@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Madurai Kamaraj University",
+    "type": "University",
+    "address": "Palkalai Nagar, Madurai - 625021",
+    "established": "1966",
+    "description": "A State University offering undergraduate, postgraduate, and doctoral programs across sciences, arts, and management. It is one of the oldest and most reputed universities in Tamil Nadu, accredited with NAAC A++ status.",
+    "image": "/images/Madurai Kamaraj University.webp"
+  },
+  {
+    "id": 2,
+    "name": "Thiagarajar College of Engineering",
+    "type": "Engineering College",
+    "address": "Thiruparankundram, Madurai - 625015",
+    "established": "1957",
+    "description": "An autonomous engineering institution affiliated with Anna University, known for its strong placement record and departments spanning CSE, ECE, Mechanical, and Civil Engineering.",
+    "image": "/images/thiagarajar-college-of-engineering-madurai-1024x576.webp"
+  },
+  {
+    "id": 3,
+    "name": "Mannar Thirumalai Naicker College",
+    "type": "Arts & Science College",
+    "address": "Pasumalai, Madurai - 625004",
+    "established": "1979",
+    "description": "An autonomous arts and science college affiliated with Madurai Kamaraj University, offering undergraduate and postgraduate programs including Computer Science, Commerce, and allied disciplines.",
+    "image": "/images/mannar-thirumalai-naicker-college-madurai-337960.webp"
+  },
+  {
+    "id": 4,
+    "name": "American College",
+    "type": "Arts & Science College",
+    "address": "Tallakulam, Madurai - 625002",
+    "established": "1881",
+    "description": "One of the oldest degree colleges in India, affiliated with Madurai Kamaraj University, offering a wide range of undergraduate and postgraduate courses in a historic campus setting.",
+    "image": "/images/American College.webp"
+  },
+  {
+    "id": 5,
+    "name": "Fatima College",
+    "type": "Women's Arts & Science College",
+    "address": "Mary Land, Madurai - 625018",
+    "established": "1953",
+    "description": "An autonomous women's college known for strong programs in science, commerce, and computer applications, affiliated with Madurai Kamaraj University.",
+    "image": "/images/Fatima College.webp"
+  },
+  {
+    "id": 6,
+    "name": "Lady Doak College",
+    "type": "Women's Arts & Science College",
+    "address": "Tallakulam, Madurai - 625002",
+    "established": "1948",
+    "description": "A premier autonomous women's college offering diverse undergraduate and postgraduate programs, recognised for academic excellence and campus heritage.",
+    "image": "/images/Lady Doak College.jpg"
+  }
+]

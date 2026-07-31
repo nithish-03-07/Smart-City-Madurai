@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Meenakshi Amman Temple",
+    "category": "Temple",
+    "description": "The most iconic landmark in Madurai, dedicated to Goddess Meenakshi (Parvati) and Lord Sundareswarar (Shiva). The complex is famous for its 14 painted gopurams (towers), the Hall of Thousand Pillars, and evening rituals. It originated roughly 2000 years ago and was greatly expanded under King Thirumalai Nayak (1623-1655 AD).",
+    "location": "Madurai Main, near Vaigai River (south bank)",
+    "timings": "5:00 AM - 12:30 PM, 4:00 PM - 9:30 PM",
+    "entryFee": "Free (camera fee applicable); Special darshan tickets available",
+    "image": "/images/Meenakshi Amman Temple.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Thirumalai Nayakkar Mahal",
+    "category": "Palace",
+    "description": "A 17th-century Indo-Saracenic palace built in 1636 by King Thirumalai Nayak. Known for its towering pillars, ornate stucco work, and the Celestial Pavilion. Only about a quarter of the original structure survives today. A light-and-sound show is held here in the evenings.",
+    "location": "Near Meenakshi Temple, Madurai Main",
+    "timings": "9:00 AM - 5:00 PM (Light & Sound show in the evening)",
+    "entryFee": "INR 10 (Indian residents), INR 50 (Foreign nationals)",
+    "image": "/images/Thirumalai Nayakkar Mahal.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Gandhi Memorial Museum",
+    "category": "Museum",
+    "description": "Housed in the historic Tamukkam Palace, this museum documents Mahatma Gandhi's life and India's freedom struggle through photographs, letters, and personal belongings, including the blood-stained garment he wore when he was assassinated.",
+    "location": "Tamukkam Palace, Gandhi Museum Road",
+    "timings": "10:00 AM - 1:00 PM, 2:00 PM - 5:30 PM (Closed on Wednesdays)",
+    "entryFee": "Free",
+    "image": "/images/gandhi museum.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Koodal Azhagar Temple",
+    "category": "Temple",
+    "description": "An ancient Vishnu temple and one of the 108 Divya Desams revered in the Vaishnava tradition. Located close to the city centre, it reflects Pandyan and Nayak-era temple architecture.",
+    "location": "Town Hall Road, Madurai Main",
+    "timings": "6:00 AM - 12:00 PM, 4:00 PM - 8:00 PM",
+    "entryFee": "Free",
+    "image": "/images/alager temple koodal nagar.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Vandiyur Mariamman Teppakulam",
+    "category": "Temple Tank",
+    "description": "A large, almost-square temple tank surrounded by steps on all four sides, with a mandapam at its centre. It hosts the famous Float Festival (Teppa Thiruvizha) during the Tamil month of Thai.",
+    "location": "Vandiyur, Madurai",
+    "timings": "6:00 AM - 8:00 PM",
+    "entryFee": "Free",
+    "image": "/images/thepa kullam.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Alagar Koyil (Alagar Kovil)",
+    "category": "Temple",
+    "description": "A scenic hill temple dedicated to Lord Vishnu (Kallalagar), located amid the Alagar hills northeast of the city. It is closely linked with the Chithirai Festival, when the deity travels to meet Meenakshi.",
+    "location": "Alagar Hills, ~21 km from Madurai",
+    "timings": "6:00 AM - 12:00 PM, 4:00 PM - 8:00 PM",
+    "entryFee": "Free",
+    "image": "/images/Alagar Koyil (Alagar Kovil).jpg"
+  },
+  {
+    "id": 7,
+    "name": "Vaigai Dam",
+    "category": "Landmark",
+    "description": "A large dam built across the Vaigai River near Andipatti in Theni district, roughly 70 km from Madurai. A popular day-trip spot with gardens and river views, often combined with visits toward Periyar Wildlife Sanctuary.",
+    "location": "Andipatti, Theni District (~70 km from Madurai)",
+    "timings": "9:00 AM - 6:00 PM",
+    "entryFee": "Nominal entry fee for gardens",
+    "image": "/images/Vaigai Dam.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Pazhamudhir Solai",
+    "category": "Temple",
+    "description": "One of the six abodes (Arupadai Veedu) of Lord Murugan, nestled in a forested hillside near Alagar Kovil, known for its natural spring and greenery.",
+    "location": "Near Alagar Hills, ~32 km from Madurai",
+    "timings": "6:00 AM - 8:00 PM",
+    "entryFee": "Free",
+    "image": "/images/palamudher so;ai.jpg"
+  }
+]

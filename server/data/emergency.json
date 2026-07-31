@@ -1,0 +1,14 @@
+[
+  { "id": 1, "service": "All-in-one Emergency (Police / Fire / Ambulance)", "number": "112", "scope": "National", "description": "India's unified emergency response number, active 24x7 and connects to police, fire, and medical dispatch." },
+  { "id": 2, "service": "Police", "number": "100", "scope": "National", "description": "Direct police helpline for law-and-order emergencies; routed through the 112 system." },
+  { "id": 3, "service": "Fire & Rescue Services", "number": "101", "scope": "National", "description": "Fire brigade and rescue dispatch for fire outbreaks and rescue operations." },
+  { "id": 4, "service": "Ambulance", "number": "108", "scope": "National", "description": "Free 24x7 emergency ambulance service for medical emergencies and accident response." },
+  { "id": 5, "service": "Madurai City Police Control Room", "number": "0452-2330100", "scope": "Madurai City", "description": "Local police control room for the Madurai city limits." },
+  { "id": 6, "service": "Madurai District Police Office", "number": "0452-2562277", "scope": "Madurai District", "description": "District police headquarters, Surveyor Colony, Alagar Kovil Main Road, Madurai." },
+  { "id": 7, "service": "Women's Helpline", "number": "1091", "scope": "National", "description": "24x7 helpline for women in distress or facing harassment." },
+  { "id": 8, "service": "Child Helpline", "number": "1098", "scope": "National", "description": "Helpline dedicated to children in need of care and protection." },
+  { "id": 9, "service": "Disaster Management Helpline", "number": "1077", "scope": "Madurai District", "description": "District administration helpline for floods, cyclones, and other disasters." },
+  { "id": 10, "service": "Government Rajaji Hospital (Emergency)", "number": "0452-2532535", "scope": "Madurai City", "description": "24x7 casualty and emergency department at the largest government hospital in the city." },
+  { "id": 11, "service": "Railway Enquiry", "number": "139", "scope": "National", "description": "Indian Railways enquiry helpline for train timings, PNR status, and general information." },
+  { "id": 12, "service": "Blood Bank Helpline", "number": "104", "scope": "National", "description": "Tamil Nadu health helpline for blood availability, ambulance dispatch, and medical advice." }
+]

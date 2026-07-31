@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Chithirai Festival",
+    "month": "April - May (Tamil month of Chithirai)",
+    "venue": "Meenakshi Amman Temple & Alagar Koyil",
+    "description": "One of the largest festivals in Tamil Nadu, celebrating the celestial wedding of Meenakshi and Sundareswarar, and the journey of Lord Kallalagar from Alagar Kovil to Madurai. Draws lakhs of devotees over roughly two weeks.",
+    "image": "/images/Chithirai Festival.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Float Festival (Teppa Thiruvizha)",
+    "month": "January - February (Tamil month of Thai)",
+    "venue": "Vandiyur Mariamman Teppakulam",
+    "description": "A spectacular festival where decorated temple deities are floated on illuminated rafts across the temple tank, commemorating the birthday of King Thirumalai Nayak.",
+    "image": "/images/Float Festival (Teppa Thiruvizha).jpg"
+  },
+  {
+    "id": 3,
+    "name": "Meenakshi Tirukalyanam (Temple Wedding Festival)",
+    "month": "April - May",
+    "venue": "Meenakshi Amman Temple",
+    "description": "The central ritual of the Chithirai festival, re-enacting the divine wedding of Goddess Meenakshi and Lord Sundareswarar with elaborate processions.",
+    "image": "/images/Meenakshi Tirukalyanam (Temple Wedding Festival).jpg"
+  },
+  {
+    "id": 4,
+    "name": "Jallikattu (Pongal season)",
+    "month": "January (around Mattu Pongal)",
+    "venue": "Villages around Madurai district (e.g., Avaniyapuram, Palamedu, Alanganallur)",
+    "description": "A traditional bull-taming sport held during the Pongal harvest festival, practiced in villages around Madurai and one of the oldest surviving sports in the region.",
+    "image": "/images/allikattu (Pongal season).jpg"
+  },
+  {
+    "id": 5,
+    "name": "Madurai Book Fair",
+    "month": "Varies (typically towards the end of the year)",
+    "venue": "Tamukkam Grounds, Madurai",
+    "description": "A popular regional book fair featuring Tamil and English publishers, drawing students and readers from across the district.",
+    "image": "/images/Madurai Book Fair.jpg"
+  }
+]

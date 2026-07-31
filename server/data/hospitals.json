@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Government Rajaji Hospital (GRH)",
+    "type": "Government / Multi-Speciality",
+    "address": "Panagal Road, Alwarpuram, Madurai - 625020",
+    "phone": "0452-2532535",
+    "description": "Established in 1842, GRH is one of the largest government hospitals in Tamil Nadu with over 2,500 beds. It is attached to Madurai Medical College and offers 24x7 emergency and specialist care, acting as a tertiary referral centre for southern Tamil Nadu.",
+    "image": "/images/RAJAJI GHH.JPG"
+  },
+  {
+    "id": 2,
+    "name": "Meenakshi Mission Hospital & Research Centre",
+    "type": "Private Multi-Speciality",
+    "address": "Lake Area, Melur Road, Madurai - 625107",
+    "phone": "0452-4263000",
+    "description": "A leading private hospital in South Tamil Nadu offering cardiology, neurosurgery, nephrology, and oncology services, with around 1,000 beds and a charitable wing for free treatment of the underprivileged.",
+    "image": "/images/Meenakshi Mission Hospital & Research Centre.webp"
+  },
+  {
+    "id": 3,
+    "name": "Apollo Speciality Hospital, Madurai",
+    "type": "Private Multi-Speciality",
+    "address": "Lake View Road, K.K. Nagar, Madurai - 625020",
+    "phone": "0452-5000005",
+    "description": "Part of the Apollo Hospitals network, offering advanced diagnostic and surgical facilities across cardiology, oncology, orthopaedics, and organ transplant services.",
+    "image": "/images/Apollo Speciality Hospital, Madurai.JPG"
+  },
+  {
+    "id": 4,
+    "name": "Aravind Eye Hospital",
+    "type": "Speciality (Eye Care)",
+    "address": "1, Anna Nagar, Madurai - 625020",
+    "phone": "0452-4356100",
+    "description": "World-renowned eye-care institute founded by Dr. G. Venkataswamy, known for high-volume, low-cost cataract surgeries and free treatment programs alongside paid services.",
+    "image": "/images/Aravind Eye Hospital.png"
+  },
+  {
+    "id": 5,
+    "name": "Vadamalayan Hospitals",
+    "type": "Private Multi-Speciality",
+    "address": "Arappalayam, Madurai - 625016",
+    "phone": "9788744646",
+    "description": "A well-established private hospital chain in Madurai offering general medicine, surgery, maternity, and emergency care across multiple city branches.",
+    "image": "/images/adamalayan Hospitals.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Velammal Medical College Hospital",
+    "type": "Teaching / Multi-Speciality",
+    "address": "Anuppanadi, Madurai - 625009",
+    "phone": "0452-2422032",
+    "description": "A medical-college-attached hospital providing comprehensive inpatient and outpatient services along with round-the-clock emergency care and diagnostics.",
+    "image": "/images/Velammal Medical College Hospital.jpg"
+  }
+]
